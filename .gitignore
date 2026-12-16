@@ -1,0 +1,3 @@
+node_modules/
+# Customer messages are private: never upload them
+data/

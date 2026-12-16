@@ -1,0 +1,14 @@
+{
+  "name": "senis-bakery",
+  "version": "1.0.0",
+  "description": "Website and contact-form server for Seni's Bakery",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

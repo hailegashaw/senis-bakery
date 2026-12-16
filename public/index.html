@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seni's Bakery – fresh bread, pastries and custom cakes baked daily.">
+  <title>Seni's Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="logo">Seni's <span>Bakery</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn btn-small">Order</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Baked fresh every morning</p>
+          <h1>Cakes, cookies &amp; bread <em>made with love.</em></h1>
+          <p class="lead">At Seni's Bakery we start before sunrise to make celebration cakes, cookie gift boxes and sweet breads by hand, designed just for your special day.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn">See the menu</a>
+            <a href="#contact" class="btn btn-outline">Order a cake</a>
+          </div>
+        </div>
+        <!-- Cake slider: put your photos in /images with these file names -->
+        <div class="hero-image slider" aria-roledescription="carousel" aria-label="Our cakes">
+          <div class="slide active">
+            <div class="photo-placeholder">Cake photo 1<br><small>images/cake-pink-bow.jpg</small></div>
+            <img src="images/cake-pink-bow.jpg" alt="Pink rosette cake with pearls and pink bows">
+          </div>
+          <div class="slide">
+            <div class="photo-placeholder">Cake photo 2<br><small>images/cake-purple-oreo.jpg</small></div>
+            <img src="images/cake-purple-oreo.jpg" alt="Purple birthday cake with Oreo cookies and white ribbons">
+          </div>
+          <div class="slide">
+            <div class="photo-placeholder">Cake photo 3<br><small>images/cake-chocolate-swirl.jpg</small></div>
+            <img src="images/cake-chocolate-swirl.jpg" alt="Birthday cake with chocolate and vanilla cream swirls">
+          </div>
+          <div class="slide">
+            <div class="photo-placeholder">Cake photo 4<br><small>images/cake-white-christening.jpg</small></div>
+            <img src="images/cake-white-christening.jpg" alt="White christening cake with angel wings, roses and a gold cross">
+          </div>
+
+          <button class="slider-arrow prev" aria-label="Previous cake">&#8249;</button>
+          <button class="slider-arrow next" aria-label="Next cake">&#8250;</button>
+          <div class="slider-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Menu ===== -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What you can order</p>
+          <h2>Made to order, <em>made for you</em></h2>
+          <p class="section-note">Every cake is made just for you. Tap <strong>Ask to order</strong> and tell us your date, size and design ideas.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter menu">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="cake">Cakes</button>
+          <button class="filter" data-filter="treats">Cookies &amp; Treats</button>
+          <button class="filter" data-filter="bread">Bread</button>
+          <button class="filter" data-filter="pastries">pastries</button>
+        </div>
+
+        <!-- Menu cards are generated from the list in js/main.js -->
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section section-alt" id="about">
+      <div class="container about">
+        <!-- Cake videos: the list of videos is in js/main.js -->
+        <div class="about-image">
+          <video id="about-video" src="videos/cake-number-13.mp4"
+                 muted autoplay playsinline preload="metadata"
+                 aria-label="Short videos of Seni's decorated cakes"></video>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Our story</p>
+          <h2>From a home kitchen to <em>your table</em></h2>
+          <p>Seni's Bakery began with family recipes and a small home oven. Friends kept asking for "just one more loaf," so we opened our doors to share them with everyone.</p>
+          <p>Today we still bake in small batches, by hand, with the same care. Stop by, say hello, and grab something warm.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Social media ===== -->
+    <section class="section" id="social">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Follow us</p>
+          <h2>See our cakes <em>come to life</em></h2>
+          <p class="section-note">New creations, behind-the-scenes videos and decorating moments. Follow along on social media.</p>
+        </div>
+        <!-- Social cards are made from the socialLinks list in js/main.js -->
+        <div class="social-grid" id="social-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Contact / Order ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact">
+        <div class="contact-info">
+          <p class="eyebrow">Visit or order</p>
+          <h2>Come say <em>hello</em></h2>
+          <ul class="info-list">
+            <li><strong>Address</strong><span>14814 Centre St NE, Calgary, AB</span></li>
+            <li><strong>Email</strong><span><a href="mailto:seni.bakery@gmail.com">seni.bakery@gmail.com</a></span></li>
+          </ul>
+          <h3>Hours</h3>
+          <table class="hours">
+            <tr><td>Monday – Friday</td><td>7:00 am – 6:00 pm</td></tr>
+            <tr><td>Saturday</td><td>8:00 am – 5:00 pm</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send us a message</h3>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="topic">I'd like to…</label>
+            <select id="topic" name="topic">
+              <option value="question">Ask a question</option>
+              <option value="order">Place an order</option>
+              <option value="catering">Ask about catering</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="field-hint">📷 Have a picture of the design you like? Email it to <a href="mailto:seni.bakery@gmail.com">seni.bakery@gmail.com</a> or send it when we reply.</small>
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn-full">Send message</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="logo">Seni's <span>Bakery</span></p>
+      <div class="footer-social" id="footer-social"></div>
+      <p>&copy; <span id="year"></span> Seni's Bakery. Baked with love.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
