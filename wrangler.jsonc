@@ -1,0 +1,9 @@
+// Cloudflare settings for Seni's Bakery
+// The website is just the files in the public folder (no server code runs).
+{
+  "name": "senisbakery",               // must match the project name in Cloudflare
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"            // the folder that goes online
+  }
+}
