@@ -32,6 +32,8 @@ const menuItems = [
     description: "Soft, golden braided bread topped with almonds and sesame seeds." },
   { name: "Cinnamon Swirl Sweet Bread", category: "bread", image: "images/Sweet-Bread.jpeg",
     description: "Soft sweet bread with a cinnamon sugar swirl, topped with icing." },
+  { name: "Sesame Bread Rolls", category: "bread", image: "images/Sesame-Bread-Rolls.jpg",
+    description: "Sesame Mini Baguettes or Sesame Bread Rolls." },
   { name: "Cream Puffs", category: "pastries", image: "images/creampuff-01.jpeg",
     description: "Light, airy pastry filled with smooth cream and dusted with powdered sugar." },
   { name: "Cream Puffs", category: "pastries", image: "images/creampuff-02.jpeg",
