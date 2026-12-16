@@ -169,15 +169,17 @@ h3 { font-size: 1.45rem; }
 .hero-image,
 .about-image {
   aspect-ratio: 4 / 5;
-  border-radius: 200px 200px var(--radius) var(--radius); /* elegant arch shape */
-  overflow: hidden;
+  /* Double frame, matching the business card: gold line near the photo, rose line outside */
+  border-radius: 32px;
+  border: 1.5px solid var(--gold);    /* inner gold line */
+  padding: 7px;                       /* gap between the gold line and the photo */
+  outline: 1.5px solid var(--rose);   /* outer rose line */
+  outline-offset: 9px;                /* gap between the gold and rose lines */
   box-shadow: var(--shadow);
-  outline: 1px solid var(--gold);
-  outline-offset: 10px;
 }
 .hero-image img,
 .about-image img,
-.about-image video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.about-image video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 24px; }
 
 .photo-placeholder {
   width: 100%;
@@ -197,7 +199,9 @@ h3 { font-size: 1.45rem; }
 .slider { position: relative; }
 .slide {
   position: absolute;
-  inset: 0;
+  inset: 7px;               /* same gap as the frame's padding */
+  border-radius: 24px;
+  overflow: hidden;
   opacity: 0;               /* hidden slides are see-through */
   transition: opacity 1s ease;
 }
