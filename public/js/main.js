@@ -5,7 +5,8 @@
 const menuItems = [
   { name: "Birthday Cake", category: "cake", image: "images/cake-purple-oreo.jpeg",
     description: "Your colours, your flavours, your message. Decorated with ribbons, pearls, cookies or anything you love." },
-  
+  { name: "Birthday Cake", category: "cake", image: "images/Tall-Drip-Cake.jpeg",
+    description: "Chocolate Drip Celebration Cake or Tall Chocolate & Vanilla Drip Cake" },
   { name: "Epiphany Cake", category: "cake", image: "images/Happy-Meskel.jpeg",
     description: "እንኳን ለብርሃነ መስቀሉ በሰላም አደረሳችሁ!" },
   { name: "Baptism Cake", category: "cake", image: "images/cake-baptism.jpg",
